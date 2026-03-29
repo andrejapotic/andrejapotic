@@ -1,7 +1,7 @@
 <h1 align="center">Welcome to my Git 👋</h1>
 
 <p align="left">
-  I'm Andreja 🙋🏼‍♂️
+  I'm Andreja
 </p>
 <p align="left">
   Software engineer with 4+ years of experience building and owning full stack software solutions that are intuitive, reliable and scalable.
